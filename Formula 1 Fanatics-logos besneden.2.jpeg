@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="nl">
+    <head>
+        <meta charset="utf-8">
+          <title>Formula 1 Fanatics</title>
+        <link rel="stylesheet" href="css/vormgeving.css">
+        <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@300&family=Poppins:wght@300&display=swap" rel="stylesheet">
+        <link rel="icon" href="images/Formula 1 Fanatics-logos besneden.3.jpeg" type="image/x-icon">
+    </head>
+    <body>
+        <div id="header">
+            <div id='menu_1'>
+              <a href="index.html">
+                <div id="menu_logo">
+                  <img src="images/Formula 1 Fanatics-logos_transparent.png" alt="F1F">
+                </div>
+              </a>
+            </div>
+                <nav id='menu_2'>
+                    <input type='checkbox' id='responsive-menu' onclick='updatemenu()'><label></label>
+                    <ul>
+                      <li><a href='/PO/index.html'>Formula 1 Fanatics</a></li>
+                      <li><a class='dropdown-arrow'>Onze Producten</a>
+                        <ul class='sub-menus'>
+                          <li><a href='/PO/accesoires.html'>Accessoires</a></li>
+                          <li><a href='/PO/jassen_truien.html'>Jassen & Truien</a></li>
+                          <li><a href='/PO/t-shirts_polos.html'>T-shirts & Polo's</a></li>
+                          <li><a href='/PO/schaalmodellen.html'>Schaalmodellen</a></li>
+                        </ul>
+                      <li><a href='/PO/extra_pagina.html'>FAQ</a></li>
+                      <li><a href='/PO/over_ons.html'>Over ons</a></li>
+                        </ul>
+                  </nav>
+                </ul>
+              </div>
+              <div id="product_naklik">
+                <img src="/PO/images/fotoschoudertas_besneden.jpg" alt="Foto Schoudertas">
+                <div id="flexbox_naast_product_naklik">   
+                  <h1>Schoudertas RedBull Racing</h1>  
+                  <div id="voorraad">
+                    <p>Op Voorraad</p>
+                    </div>
+                    <h3>€19.99</h3>
+                  <p>Stap in de wereld van snelheid en adrenaline met de Schoudertas Red Bull Racing. Dit is niet zomaar een tas; het is een statement, een symbool van passie voor snelheid en een eerbetoon aan het meest opwindende Formule 1-team ter wereld. Deze schoudertas ademt de geest van Red Bull Racing. Het opvallende ontwerp, geïnspireerd door de strakke lijnen van de raceauto's, laat zien dat je een liefhebber bent van pure snelheid en innovatie. Met het iconische Red Bull Racing-logo ben je altijd verbonden met de wereld van de Formule 1, waar elke milliseconde telt.Functionaliteit ontmoet stijl in deze tas. Met voldoende ruimte voor al je benodigdheden, is de Schoudertas Red Bull Racing de perfecte metgezel voor zowel dagelijkse avonturen als speciale momenten. Of je nu onderweg bent naar je werk, de sportschool of een Grand Prix-evenement, deze tas houdt je essentials georganiseerd en binnen handbereik. Het duurzame materiaal en de hoogwaardige afwerking zorgen ervoor dat deze schoudertas niet alleen een eerbetoon is aan de racewereld, maar ook een betrouwbare metgezel voor de lange termijn. Het is niet zomaar een accessoire; het is een investering in stijl, functionaliteit en de opwindende levensstijl van Red Bull Racing.Dus, waar wacht je nog op? Haal de Schoudertas Red Bull Racing in huis en draag het embleem van snelheid met trots. Laat de wereld zien dat je deel uitmaakt van de racefamilie en omarm de krachtige energie van Red Bull Racing, elke dag, overal waar je gaat!</p>
+                </div>
+              </div>
+            <div id="flexbox_onder_alles">
+            <div class="flexbox1">
+              <a href="/PO/extra_pagina.html">Privacy Beleid</a>
+                <p>-</p>
+              <a href="/PO/extra_pagina.html">Algemene Voorwaarden</a>
+                <p>-</p>
+              <a href="/PO/extra_pagina.html">Wat zijn Cookies?</a>
+            </div>
+          </div>  
+          <div id="copyright_onderaan">
+            <p>&copy; 2023 Formule 1 Fanatics. Alle rechten voorbehouden. | Website gemaakt door MTB Productions |               <a href="/PO/extra_pagina.html">Privacy Beleid</a>
+              |               <a href="/PO/extra_pagina.html">Algemene Voorwaarden</a>
+            </p>
+        </div>
+    </body>
+</html>
+

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="nl">
+    <head>	
+        <meta charset="utf-8">
+          <title>Formula 1 Fanatics</title>
+        <link rel="stylesheet" href="css/vormgeving.css">
+        <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@300&family=Poppins:wght@300&display=swap" rel="stylesheet">
+        <link rel="icon" href="images/Formula 1 Fanatics-logos besneden.3.jpeg" type="image/x-icon">
+    </head>
+    <body>
+        <div id="header">
+            <div id='menu_1'>
+              <a href="index.html">
+                <div id="menu_logo">
+                  <img src="images/Formula 1 Fanatics-logos_transparent.png" alt="F1F">
+                </div>
+              </a>
+            </div>
+                <nav id='menu_2'>
+                    <input type='checkbox' id='responsive-menu' onclick='updatemenu()'><label></label>
+                    <ul>
+                      <li><a href='/PO/index.html'>Formula 1 Fanatics</a></li>
+                      <li><a class='dropdown-arrow'>Onze Producten</a>
+                        <ul class='sub-menus'>
+                          <li><a href='/PO/accesoires.html'>Accessoires</a></li>
+                          <li><a href='/PO/jassen_truien.html'>Jassen & Truien</a></li>
+                          <li><a href='/PO/t-shirts_polos.html'>T-shirts & Polo's</a></li>
+                          <li><a href='/PO/schaalmodellen.html'>Schaalmodellen</a></li>
+                        </ul>
+                      <li><a href='/PO/extra_pagina.html'>FAQ</a></li>
+                      <li><a href='/PO/over_ons.html'>Over ons</a></li>
+                        </ul>
+                  </nav>
+                </ul>
+              </div>
+              <div id="product_naklik">
+                <img src="/PO/images/fotosleutelhanger.jpg" alt="Foto Sleutelhanger">
+                <div id="flexbox_naast_product_naklik">   
+                  <h1>Sleutelhanger RedBull Racing</h1>  
+                  <div id="niet_op_voorraad">
+                    <p>Nog 3 op voorraad!</p>
+                    </div>
+                    <h3>€4.99</h3>
+                  <p>De Sleutelhanger Red Bull Racing, een absolute must-have voor elke Formule 1-fanaat die zijn passie voor snelheid en adrenaline wil laten zien! Deze sleutelhanger is niet zomaar een accessoire; het is een eerbetoon aan het onverslaanbare Red Bull Racing-team, een symbool van pure kracht en ongeëvenaarde snelheid.Gemaakt met oog voor detail, straalt deze sleutelhanger klasse uit. Het Red Bull Racing-logo pronkt trots, en het voelt als een klein stukje van de race-actie in je hand. Maar deze sleutelhanger biedt meer dan alleen visuele aantrekkingskracht; het is een multifunctioneel meesterwerk.Met trots introduceren we de verborgen kracht van deze sleutelhanger - de geïntegreerde bieropener. Of je nu thuis bent met vrienden, op een feestje of zelfs op het circuit, deze sleutelhanger transformeert moeiteloos van een symbool van raceglorie naar een praktisch gereedschap voor het openen van je favoriete drankje. Laat de pitstop van het dagelijks leven soepeler verlopen met de Sleutelhanger Red Bull Racing.Dus waar wacht je nog op? Haal vandaag nog de Sleutelhanger Red Bull Racing in huis en laat de wereld zien dat jij een ware fan bent van snelheid, power en de ongeëvenaarde stijl van Red Bull Racing! Het is niet zomaar een sleutelhanger; het is jouw toegang tot de opwinding van de Formule 1, verpakt in een compact en functioneel meesterwerk. Red Bull Racing - altijd een stap vooruit, net als jij met deze sleutelhanger in je hand!</p>
+                </div>
+              </div>
+            <div id="flexbox_onder_alles">
+            <div class="flexbox1">
+              <a href="/PO/extra_pagina.html">Privacy Beleid</a>
+                <p>-</p>
+              <a href="/PO/extra_pagina.html">Algemene Voorwaarden</a>
+                <p>-</p>
+              <a href="/PO/extra_pagina.html">Wat zijn Cookies?</a>
+            </div>
+          </div>  
+          <div id="copyright_onderaan">
+            <p>&copy; 2023 Formule 1 Fanatics. Alle rechten voorbehouden. | Website gemaakt door MTB Productions |               <a href="/PO/extra_pagina.html">Privacy Beleid</a>
+              |               <a href="/PO/extra_pagina.html">Algemene Voorwaarden</a>
+            </p>
+        </div>
+    </body>
+</html>
+
+

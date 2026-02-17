@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="nl">
+    <head>	
+        <meta charset="utf-8">
+            <title>Formula 1 Fanatics</title>
+        <link rel="stylesheet" href="css/vormgeving.css">
+        <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@300&family=Poppins:wght@300&display=swap" rel="stylesheet">
+        <link rel="icon" href="images/Formula 1 Fanatics-logos besneden.3.jpeg" type="image/x-icon">
+    </head>
+    <body>
+        <div id="header">
+            <div id='menu_1'>
+              <a href="index.html">
+                <div id="menu_logo">
+                  <img src="images/Formula 1 Fanatics-logos_transparent.png" alt="F1F">
+                </div>
+              </a>
+            </div>
+                <nav id='menu_2'>
+                    <input type='checkbox' id='responsive-menu' onclick='updatemenu()'><label></label>
+                    <ul>
+                      <li><a href='/PO/index.html'>Formula 1 Fanatics</a></li>
+                      <li><a class='dropdown-arrow'>Onze Producten</a>
+                        <ul class='sub-menus'>
+                          <li><a href='/PO/accesoires.html'>Accessoires</a></li>
+                          <li><a href='/PO/jassen_truien.html'>Jassen & Truien</a></li>
+                          <li><a href='/PO/t-shirts_polos.html'>T-shirts & Polo's</a></li>
+                          <li><a href='/PO/schaalmodellen.html'>Schaalmodellen</a></li>
+                        </ul>
+                      <li><a href='/PO/extra_pagina.html'>FAQ</a></li>
+                      <li><a href='/PO/over_ons.html'>Over ons</a></li>
+                        </ul>
+                  </nav>
+                </ul>
+              </div>
+              <div id="product_naklik">
+                <img src="/PO/images/tp5.8k.jpg" alt="Foto McLaren 2023 Lando Norris T-shirt">
+                <div id="flexbox_naast_product_naklik">   
+                  <h1>McLaren 2023 Lando Norris T-shirt</h1>  
+                  <div id="voorraad">
+                    <p>Op Voorraad</p>
+                    </div>
+                    <h3>€79.99</h3>
+                  <p>Dompel jezelf onder in de opwinding van de Formule 1 en omarm de snelheid en stijl met het McLaren 2023 Lando Norris T-shirt. Dit is niet zomaar een kledingstuk; het is een eerbetoon aan de razende passie van de racewereld en de buitengewone vaardigheden van een coureur die de grenzen van snelheid verlegt. Met dit T-shirt ben je niet alleen een toeschouwer, maar een deel van het onverschrokken McLaren Racing-team. Het ontwerp van dit shirt weerspiegelt de dynamiek van de sport en draagt de handtekening van de ongelofelijke Lando Norris. De levendige kleuren en gedurfde graphics brengen de adrenaline van het circuit naar jouw dagelijkse leven. Het voelt niet alleen als een kledingstuk; het is een symbool van jouw toewijding aan de snelste sport ter wereld. Gemaakt van hoogwaardig materiaal, belichaamt het T-shirt comfort en duurzaamheid, perfect om te dragen tijdens intense racesessies of gewoon als eerbetoon aan je favoriete coureur. Of je nu een doorgewinterde Formule 1-fan bent of net begint met het volgen van de sport, dit T-shirt voegt een extra dimensie toe aan je liefde voor McLaren Racing. Met de aankoop van het McLaren 2023 Lando Norris T-shirt ben je niet alleen een toeschouwer; je wordt een deel van de racehistorie. Laat zien dat je de snelheid ademt, zowel op als naast het circuit. Grijp deze kans om je passie te uiten en een stukje Formule 1-geschiedenis in handen te krijgen. Wees de snelheid. Wees McLaren.</p>
+                </div>
+              </div>
+            <div id="flexbox_onder_alles">
+            <div class="flexbox1">
+              <a href="/PO/extra_pagina.html">Privacy Beleid</a>
+                <p>-</p>
+              <a href="/PO/extra_pagina.html">Algemene Voorwaarden</a>
+                <p>-</p>
+              <a href="/PO/extra_pagina.html">Wat zijn Cookies?</a>
+            </div>
+          </div>  
+          <div id="copyright_onderaan">
+            <p>&copy; 2023 Formule 1 Fanatics. Alle rechten voorbehouden. | Website gemaakt door MTB Productions |               <a href="/PO/extra_pagina.html">Privacy Beleid</a>
+              |               <a href="/PO/extra_pagina.html">Algemene Voorwaarden</a>
+            </p>
+        </div>
+    </body>
+</html>
+
+

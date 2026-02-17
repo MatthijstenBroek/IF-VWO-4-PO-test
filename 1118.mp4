@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="nl">
+    <head>	
+        <meta charset="utf-8">
+          <title>Formula 1 Fanatics</title>
+        <link rel="stylesheet" href="css/vormgeving.css">
+        <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@300&family=Poppins:wght@300&display=swap" rel="stylesheet">
+        <link rel="icon" href="images/Formula 1 Fanatics-logos besneden.3.jpeg" type="image/x-icon">
+    </head>
+    <body>
+        <div id="header">
+            <div id='menu_1'>
+              <a href="index.html">
+                <div id="menu_logo">
+                  <img src="images/Formula 1 Fanatics-logos_transparent.png" alt="F1F">
+                </div>
+              </a>
+            </div>
+                <nav id='menu_2'>
+                    <input type='checkbox' id='responsive-menu' onclick='updatemenu()'><label></label>
+                    <ul>
+                      <li><a href='/PO/index.html'>Formula 1 Fanatics</a></li>
+                      <li><a class='dropdown-arrow'>Onze Producten</a>
+                        <ul class='sub-menus'>
+                          <li><a href='/PO/accesoires.html'>Accessoires</a></li>
+                          <li><a href='/PO/jassen_truien.html'>Jassen & Truien</a></li>
+                          <li><a href='/PO/t-shirts_polos.html'>T-shirts & Polo's</a></li>
+                          <li><a href='/PO/schaalmodellen.html'>Schaalmodellen</a></li>
+                        </ul>
+                      <li><a href='/PO/extra_pagina.html'>FAQ</a></li>
+                      <li><a href='/PO/over_ons.html'>Over ons</a></li>
+                        </ul>
+                  </nav>
+                </ul>
+              </div>
+              <div id="product_naklik">
+                <img src="/PO/images/tp4.4k.jpg" alt="Foto Mercedes-AMG F1 2023 Team T-Shirt">
+                <div id="flexbox_naast_product_naklik">   
+                  <h1>Mercedes-AMG F1 2023 Team T-Shirt</h1>  
+                  <div id="voorraad">
+                    <p>Op Voorraad</p>
+                    </div>
+                    <h3>€97.99</h3>
+                  <p>Het Mercedes-AMG F1 2023 Team T-Shirt is niet zomaar een kledingstuk, het is een statement van passie, snelheid en ongeëvenaarde stijl. Dit exclusieve shirt tilt jouw liefde voor de Formule 1 naar een geheel nieuw niveau, waarbij je de opwinding en het prestige van het Mercedes-AMG Petronas Formula One Team recht op je huid voelt. Dompel jezelf onder in de wereld van de snelste sport ter wereld met dit hoogwaardige shirt, dat is doordrenkt met de geest van racen. Het ademende materiaal zorgt voor ultiem comfort, of je nu op de tribune zit en de adrenaline van de race voelt of gewoon ontspant met vrienden. Het dynamische ontwerp, geïnspireerd op de innovatieve aerodynamica van de Formule 1-wagens, maakt een krachtig statement over jouw toewijding aan de sport. Draag met trots de officiële kleuren van het Mercedes-AMG Petronas Formula One Team en laat zien dat jij deel uitmaakt van de wereld van winnaars. Of je nu een doorgewinterde fan bent die de successen van het team van dichtbij heeft gevolgd of een nieuwkomer die zich wil onderdompelen in de sensatie van de Formule 1, dit T-shirt is de belichaming van jouw enthousiasme. Laat de wereld weten dat jij klaar bent om de snelheid te omarmen, het podium te betreden en de overwinning te vieren. Met het Mercedes-AMG F1 2023 Team T-Shirt ben je niet alleen een toeschouwer; je bent een deel van de race, een essentieel onderdeel van de ongekende triomfen die dit team blijft behalen. Grijp dit unieke stuk nu, en breng jouw passie voor Formule 1 naar de voorgrond van jouw stijl.</p>
+                </div>
+              </div>
+            <div id="flexbox_onder_alles">
+            <div class="flexbox1">
+              <a href="/PO/extra_pagina.html">Privacy Beleid</a>
+                <p>-</p>
+              <a href="/PO/extra_pagina.html">Algemene Voorwaarden</a>
+                <p>-</p>
+              <a href="/PO/extra_pagina.html">Wat zijn Cookies?</a>
+            </div>
+          </div>  
+          <div id="copyright_onderaan">
+            <p>&copy; 2023 Formule 1 Fanatics. Alle rechten voorbehouden. | Website gemaakt door MTB Productions |               <a href="/PO/extra_pagina.html">Privacy Beleid</a>
+              |               <a href="/PO/extra_pagina.html">Algemene Voorwaarden</a>
+            </p>
+        </div>
+    </body>
+</html>
+
+
